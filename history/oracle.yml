@@ -1,7 +1,7 @@
 url: https://oracle.intech.studio/healthz
-status: up
-code: 200
-responseTime: 466
-lastUpdated: 2026-12-06T03:39:11.167Z
+status: down
+code: 503
+responseTime: 151
+lastUpdated: 2026-12-07T03:50:21.116Z
 startTime: 2025-06-30T13:17:14.969Z
 generator: Upptime <https://github.com/upptime/upptime>
