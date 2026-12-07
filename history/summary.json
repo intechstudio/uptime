@@ -152,17 +152,17 @@
     "url": "https://oracle.intech.studio/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/oracle.intech.studio.ico",
     "slug": "oracle",
-    "status": "down",
-    "uptime": "96.87%",
-    "uptimeDay": "94.70%",
-    "uptimeWeek": "99.24%",
-    "uptimeMonth": "99.83%",
-    "uptimeYear": "96.00%",
+    "status": "up",
+    "uptime": "96.80%",
+    "uptimeDay": "56.46%",
+    "uptimeWeek": "93.78%",
+    "uptimeMonth": "98.57%",
+    "uptimeYear": "95.90%",
     "time": 673,
-    "timeDay": 182,
-    "timeWeek": 421,
-    "timeMonth": 592,
-    "timeYear": 702,
+    "timeDay": 375,
+    "timeWeek": 459,
+    "timeMonth": 597,
+    "timeYear": 703,
     "dailyMinutesDown": {
       "2025-12-18": 522,
       "2025-12-17": 1297,
@@ -198,7 +198,7 @@
       "2026-08-25": 57,
       "2026-09-08": 208,
       "2026-09-21": 741,
-      "2026-12-07": 76
+      "2026-12-07": 627
     }
   },
   {
